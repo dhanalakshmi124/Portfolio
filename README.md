@@ -2,7 +2,7 @@
 
 [View the GitHub Pages site](https://dhanalakshmi124.github.io/Portfolio/)
 
-This static portfolio introduces Dhanalakshmi Paidala, a B.Tech Computer Science student specializing in IoT. It highlights her appointment scheduling project built with Python, Flask, and MongoDB, along with her technical skills, education, and CodeTantra credentials.
+This portfolio highlights Dhanalakshmi Paidala’s work in software implementation and application support. It features a PHP and MySQL College ERP, a Python and Flask appointment scheduler, and her technical skills, education, and CodeTantra credentials.
 
 ## Run locally
 

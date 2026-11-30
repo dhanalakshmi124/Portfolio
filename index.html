@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Dhanalakshmi Paidala, a Computer Science student specializing in IoT. Explore her Python and Flask appointment scheduling project, technical skills, and CodeTantra credentials.">
-  <title>Dhanalakshmi Paidala | Python &amp; Flask Portfolio</title>
+  <meta name="description" content="Dhanalakshmi Paidala’s portfolio in software implementation, application support, SQL, and full-stack development, featuring a College ERP and an appointment scheduler.">
+  <title>Dhanalakshmi Paidala | Software Implementation &amp; Application Support</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./portfolio.css?v=92ddbfc8b826">
+  <link rel="stylesheet" href="./portfolio.css?v=5349d919bf2c">
   <script src="./portfolio.js?v=e31155a8f6cb" defer></script>
 </head>
 <body>
@@ -21,7 +21,7 @@
         <span class="brand-name">Dhanalakshmi Paidala</span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#projects">Work</a>
+        <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
@@ -35,62 +35,81 @@
       <div id="about">
         <p class="eyebrow">Computer Science · IoT</p>
         <h1 id="name">Dhanalakshmi<br>Paidala</h1>
-        <p class="hero-role">Python &amp; Flask web development</p>
-        <p class="lead">I’m a B.Tech Computer Science student specializing in IoT. My featured project is a full-stack web app for booking and managing appointments.</p>
+        <p class="hero-role">Software implementation &amp; application support</p>
+        <p class="lead">I turn requirements into working applications. I’ve configured role-based access for a college ERP, written SQL for academic reporting, and supported the system after deployment.</p>
         <div class="actions">
-          <a class="button button-primary" href="#projects">View my project <span aria-hidden="true">↓</span></a>
+          <a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↓</span></a>
           <a class="button button-secondary" href="mailto:dhanalakshmipaidala3@gmail.com">Email me</a>
         </div>
         <ul class="profile-links" aria-label="Professional profiles">
-          <li><a href="https://www.linkedin.com/in/dhanalakshmi-paidala-b872282ba">LinkedIn</a></li>
+          <li><a href="https://www.linkedin.com/in/dhanalakshmi-paidala/">LinkedIn</a></li>
           <li><a href="https://github.com/dhanalakshmi124">GitHub</a></li>
         </ul>
       </div>
 
-      <figure class="workflow">
-        <figcaption>
-          <span class="workflow-label">Appointment Scheduling System</span>
-          <strong>Application flow</strong>
-        </figcaption>
-        <ol class="workflow-steps">
-          <li><span class="workflow-layer">Interface</span><strong>Book or update an appointment</strong></li>
-          <li><span class="workflow-layer">Flask</span><strong>Process the request</strong></li>
-          <li><span class="workflow-layer">MongoDB</span><strong>Store and retrieve records</strong></li>
-        </ol>
-      </figure>
+      <section class="erp-overview" aria-labelledby="overview-title">
+        <p class="overview-label">Featured project</p>
+        <h2 id="overview-title">College ERP</h2>
+        <dl class="overview-stats">
+          <div><dt>Implemented</dt><dd>8+ modules</dd></div>
+          <div><dt>Role-based dashboards</dt><dd>Admin, HOD, Staff</dd></div>
+          <div><dt>Deployed to</dt><dd>Hostinger</dd></div>
+        </dl>
+        <a href="#college-erp">Explore the ERP project <span aria-hidden="true">↓</span></a>
+      </section>
     </section>
 
     <section class="container section" id="projects" aria-labelledby="work-title">
-      <h2 id="work-title">Featured project</h2>
-      <article class="project-card">
-        <div class="project-summary">
-          <h3>Appointment Scheduling System</h3>
-          <p>A web application for booking, updating, and managing appointments.</p>
-          <ul class="tags" aria-label="Project technologies">
-            <li>Python</li>
-            <li>Flask</li>
-            <li>MongoDB</li>
-            <li>API integration</li>
-          </ul>
-        </div>
-        <div class="project-contributions">
-          <h4>My contributions</h4>
-          <ul>
-            <li>Designed the interface for booking and updating appointments.</li>
-            <li>Developed the Python and Flask backend and integrated APIs.</li>
-            <li>Used MongoDB to store and retrieve appointment records.</li>
-          </ul>
-        </div>
-      </article>
+      <h2 id="work-title">Projects</h2>
+      <div class="project-list">
+        <article class="project-card" id="college-erp" aria-labelledby="erp-title">
+          <div class="project-summary">
+            <h3 id="erp-title">College ERP Management System</h3>
+            <p>A full-stack college ERP covering attendance, timetables, leave, events, and announcements across 8+ modules.</p>
+            <ul class="tags" aria-label="ERP technologies">
+              <li>PHP</li><li>MySQL</li><li>JavaScript</li><li>HTML &amp; CSS</li>
+            </ul>
+          </div>
+          <div class="project-contributions">
+            <h4>Implementation and support</h4>
+            <ul>
+              <li>Gathered requirements and translated them into workflows and module configurations.</li>
+              <li>Configured role-based access for Admin, HOD, and Staff, with authentication, session management, and input validation.</li>
+              <li>Designed relational database schemas and optimized SQL queries for academic reporting.</li>
+              <li>Tested and deployed the system to Hostinger, then troubleshot issues after deployment.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="project-card" id="appointment-scheduling" aria-labelledby="appointments-title">
+          <div class="project-summary">
+            <h3 id="appointments-title">Appointment Scheduling System</h3>
+            <p>A web application for booking, updating, and managing appointments.</p>
+            <ul class="tags" aria-label="Scheduling technologies">
+              <li>Python</li><li>Flask</li><li>MongoDB</li><li>REST APIs</li>
+            </ul>
+            <a class="project-source" href="https://github.com/dhanalakshmi124/Appoinment-management">View scheduling source on GitHub</a>
+          </div>
+          <div class="project-contributions">
+            <h4>Development and troubleshooting</h4>
+            <ul>
+              <li>Built appointment workflows with create, read, update, and delete operations.</li>
+              <li>Integrated REST APIs and used MongoDB to store and retrieve appointment records.</li>
+              <li>Designed the booking interface and debugged application performance issues.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section class="container section" id="skills" aria-labelledby="skills-title">
       <h2 id="skills-title">Technical skills</h2>
       <dl class="skills-grid">
-        <div><dt>Backend</dt><dd>Python, Flask</dd></div>
-        <div><dt>Web</dt><dd>HTML, CSS</dd></div>
-        <div><dt>Databases</dt><dd>MongoDB, MySQL</dd></div>
-        <div><dt>Development</dt><dd>API integration, debugging</dd></div>
+        <div><dt>Implementation</dt><dd>Requirements gathering, workflow and module configuration</dd></div>
+        <div><dt>Application support</dt><dd>Testing, troubleshooting, deployment, issue resolution</dd></div>
+        <div><dt>ERP systems</dt><dd>Role-based access control, attendance and leave management</dd></div>
+        <div><dt>Databases</dt><dd>MySQL, MongoDB, SQL queries, relational database design</dd></div>
+        <div><dt>Backend</dt><dd>PHP, Python, Flask, REST API development</dd></div>
+        <div><dt>Frontend</dt><dd>JavaScript, HTML5, CSS3</dd></div>
       </dl>
     </section>
 
@@ -103,8 +122,21 @@
           <p>Parvatha Reddy Babul Reddy Visvodaya Institute of Technology &amp; Science</p>
           <dl class="education-details">
             <div><dt>CGPA</dt><dd>8.02</dd></div>
-            <div><dt>Duration</dt><dd>Sep 2022 – present</dd></div>
+            <div><dt>Duration</dt><dd>Sep 2022 – Apr 2026</dd></div>
           </dl>
+          <details class="school-history">
+            <summary>Earlier education</summary>
+            <dl>
+              <div>
+                <dt>Intermediate (M.P.C.)</dt>
+                <dd>Priyadarshini Junior College, Atmakur · 2020–2022 · 79%</dd>
+              </div>
+              <div>
+                <dt>Secondary School Certificate (SSC)</dt>
+                <dd>Z P P High School, Mahimalur · 2019–2020 · 95%</dd>
+              </div>
+            </dl>
+          </details>
         </div>
       </section>
       <section id="certifications" aria-labelledby="certifications-title">
@@ -119,6 +151,10 @@
             <a href="https://visvodayata.codetantra.com/cert/certificate.jsp?certId=CT403-uLTNVSl-ch2" aria-label="View HTML, CSS and JavaScript credential">View credential</a>
           </li>
         </ul>
+        <div class="languages">
+          <h3>Languages</h3>
+          <p>Telugu, English, and Hindi</p>
+        </div>
       </section>
     </div>
 
@@ -126,11 +162,11 @@
       <div class="container contact-inner">
         <div>
           <h2 id="contact-title">Get in touch</h2>
-          <p>I’m interested in early-career opportunities in software development.</p>
+          <p>I’m interested in early-career roles in software implementation and application support.</p>
         </div>
         <div class="contact-links">
           <a class="button button-primary" href="mailto:dhanalakshmipaidala3@gmail.com">Email me</a>
-          <a href="https://www.linkedin.com/in/dhanalakshmi-paidala-b872282ba">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/dhanalakshmi-paidala/">LinkedIn</a>
           <a href="https://github.com/dhanalakshmi124">GitHub</a>
           <a href="tel:+916305669553">Call me</a>
         </div>
