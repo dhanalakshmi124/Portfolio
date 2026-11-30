@@ -1,6 +1,6 @@
 # Dhanalakshmi Paidala Portfolio Website
 
-[View the GitHub repository](https://github.com/dhanalakshmi124/Portfolio)
+[Visit the portfolio](https://dhana.pages.dev/) · [View the GitHub repository](https://github.com/dhanalakshmi124/Portfolio)
 
 ## Overview
 
@@ -76,7 +76,6 @@ portfolio/
 #### Technical Skills
 
 * Python
-* JavaScript
 * Flask
 * HTML
 * CSS
@@ -108,8 +107,8 @@ portfolio/
 
 ### 6. Certifications
 
-* Python Programming
-* HTML, CSS & JavaScript
+* [Python Programming](https://visvodayata.codetantra.com/cert/certificate.jsp?certId=CT403-uLTNVSl-cjL)
+* [HTML, CSS & JavaScript](https://visvodayata.codetantra.com/cert/certificate.jsp?certId=CT403-uLTNVSl-ch2)
 
 ### 7. Contact
 
@@ -138,7 +137,7 @@ cd Portfolio
 You can easily customize:
 
 * Personal information
-* Skills and proficiency levels
+* Skills
 * Projects
 * Certifications
 * Contact details
@@ -163,7 +162,7 @@ Computer Science Student (IoT Specialization)
 
 Email: [dhanalakshmipaidala3@gmail.com](mailto:dhanalakshmipaidala3@gmail.com)
 
-LinkedIn: linkedin.com/in/dhanalakshmi
+[LinkedIn profile](https://www.linkedin.com/in/dhanalakshmi-paidala-b872282ba)
 
 ## License
 
