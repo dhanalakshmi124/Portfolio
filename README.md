@@ -1,5 +1,7 @@
 # Dhanalakshmi Paidala Portfolio Website
 
+[View the GitHub repository](https://github.com/dhanalakshmi124/Portfolio)
+
 ## Overview
 
 This is a personal portfolio website designed and developed for **Dhanalakshmi Paidala**, a Computer Science student specializing in the **Internet of Things (IoT)**. The website showcases academic achievements, technical skills, projects, certifications, and contact information in a modern, responsive, and interactive design.
@@ -80,8 +82,6 @@ portfolio/
 * CSS
 * MongoDB
 * MySQL
-* C/C++
-* Java
 
 #### Soft Skills
 
@@ -104,7 +104,7 @@ portfolio/
 * Developed using Python and Flask
 * MongoDB integration
 * Appointment booking and management features
-* REST API implementation
+* API integration
 
 ### 6. Certifications
 
@@ -122,13 +122,13 @@ portfolio/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/portfolio.git
+git clone https://github.com/dhanalakshmi124/Portfolio.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd portfolio
+cd Portfolio
 ```
 
 3. Open `index.html` in your browser.
@@ -147,7 +147,7 @@ You can easily customize:
 
 ## Future Enhancements
 
-* Resume download feature
+* Direct resume download when a publishable resume file is available
 * Project gallery with live demos
 * Blog section
 * Contact form with backend integration
@@ -171,4 +171,4 @@ This project is open-source and available for educational and personal portfolio
 
 ---
 
-© 2024 Dhanalakshmi Paidala. All Rights Reserved.
+© 2026 Dhanalakshmi Paidala. All Rights Reserved.
